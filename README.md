@@ -1,5 +1,8 @@
 <img width="409" height="409" alt="Uma_Photo_Badge" src="https://github.com/user-attachments/assets/00cd30ec-6f10-46da-bafd-bc2c5effa7a0" />
-## Hi there 👋
+
+
+
+Hello!!
 
 <!--
 **UmaDeviDuddu/UmaDeviDuddu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -16,7 +19,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-Hello!!! I am Uma - a Principal PM who loves "Getting things Done" 
+I am Uma - a Principal PM who loves "Getting things Done" 
 
 At the forefront of AI and cloud infrastructure. 20+ years transforming technical complexity into products that scale. I own and drive programs/ products with AI systems and cloud platforms where architecture decisions have business impact. My expertise spans the full stack—from ML infrastructure and data architecture to cross-functional execution across global teams. I've built my career solving the hardest technical-organizational problems: aligning distributed teams, shipping products that handle scale, and turning emerging technologies into production reality.
 
