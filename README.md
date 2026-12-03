@@ -24,3 +24,6 @@ What sets me apart is the ability to operate at multiple altitudes simultaneousl
 Core strengths: AI/ML strategy • Execution Excellence • Enterprise cloud architecture • Security • Technical leadership • Data platform development • Strategic roadmap execution
 
 🔭 I’m currently building hands-on with Python, LLM apps, evals and agents.
+
+## Connect with me
+https://www.linkedin.com/in/umadeviduddu/
